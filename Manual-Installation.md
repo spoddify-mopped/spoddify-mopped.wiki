@@ -72,7 +72,37 @@ npm install -g spoddify-mopped
 
 ## Step 4: SystemD Service
 
-TODO
+Create the user service file using any text editor:
+
+```bash
+vim /etc/systemd/user/spoddify-mopped.service
+```
+
+and insert the following content:
+
+```bash
+[Unit]
+Description=A spotify player for office use, with a voting system to select music and automatic song sorting.
+Documentation=https://github.com/davidborzek/spoddify-mopped/
+Wants=sound.target
+After=sound.target
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+ExecStart=spoddify-mopped --config-path ~/.config/spoddify-mopped/config.json
+Restart=always
+RestartSec=12
+
+[Install]
+WantedBy=default.target
+```
+
+If you want to enable autostart for this service:
+
+```bash
+systemctl --user enable spoddify-mopped
+```
 
 ## Step 5: Configuration
 
