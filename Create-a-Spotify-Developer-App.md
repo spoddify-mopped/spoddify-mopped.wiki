@@ -20,7 +20,7 @@ To use Spoddify Mopped a Spotify developer app is required. This guide provides 
 
 5. Click on _Show Client Secret_ and copy the _Client ID_ and the _Client Secret_.
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/36125892/154862141-086dc109-f435-4c7d-9626-2ca5c0613ee6.png" alt="Create an App" height="200px" />
+  <img src="https://user-images.githubusercontent.com/36125892/154862141-086dc109-f435-4c7d-9626-2ca5c0613ee6.png" alt="Create an App" height="150px" />
 </p>
 
 Configure the Spoddify Mopped with the obtained _Client ID_ and the _Client Secret_. You might want to change the Redirect Base URI as well.
