@@ -8,7 +8,8 @@ To use Spoddify Mopped a Spotify developer app is required. This guide provides 
   <img src="https://user-images.githubusercontent.com/36125892/154861855-4c21146e-08fc-4472-b8f1-9ae5e5027eed.png" alt="Create an App" height="500px" />
 </p>
 
-3. Click on _Edit Settings_ and fill in a __Redirect URI_ matching to your host and click on _Add_.
+3. Click on _Edit Settings_ and fill in a _Redirect URI_ confirm with _Add_.
+   * This might be the local ip of your host
    * e.g. `http://localhost:8080/api/callback`
    * `/api/callback` is always this path
 
