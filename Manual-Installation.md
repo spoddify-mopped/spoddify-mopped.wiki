@@ -112,7 +112,7 @@ and put the following content into it:
 }
 ```
 
-Follow [this guide]() to create a Spotify developer app and replace `<YOUR_SPOTIFY_CLIENT_ID>` and `<YOUR_SPOTIFY_CLIENT_SECRET>`.
+Follow [this guide](https://github.com/davidborzek/spoddify-mopped/wiki/Create-a-Spotify-Developer-App) to create a Spotify developer app and replace `<YOUR_SPOTIFY_CLIENT_ID>` and `<YOUR_SPOTIFY_CLIENT_SECRET>`.
 It may also be necessary to adapt the `redirectBaseUri`. This might be the local ip of your host.
 
 More information about _Config via File_ can be found [here](https://github.com/davidborzek/spoddify-mopped/wiki/Config-File).
