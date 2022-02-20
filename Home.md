@@ -17,7 +17,7 @@ But it can be run on any other machine as well.
 
 # Installation Instructions
 
-- [Setup manually]()
+- [Setup manually](https://github.com/davidborzek/spoddify-mopped/wiki/Manual-Installation)
 
 # Contributing
 
