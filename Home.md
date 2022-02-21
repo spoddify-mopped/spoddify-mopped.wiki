@@ -15,7 +15,7 @@ But it can be run on any other machine as well.
 
 - Play playlists based on votes
 - Discover new music and insert songs to automatically sorted playlists
-- Browse artist, albums and playlist
+- Browse artist, albums and playlists
 - View the current playing song
 - Modern user interface
 - Secure Spotify login
