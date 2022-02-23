@@ -45,7 +45,7 @@ The installation is described [here](https://www.rust-lang.org/tools/install).
 Clone the git repo to a temporary directory:
 
 ```bash
-git clone https://github.com/davidborzek/spotifyd.git
+git clone https://github.com/spoddify-mopped/spotifyd
 ```
 
 Build Spotifyd:
@@ -54,7 +54,7 @@ Build Spotifyd:
 cargo build --release
 ```
 
-You might want to use some feature flags for specific audio backends, described [here](https://github.com/davidborzek/spotifyd/blob/master/docs/src/installation/Feature-flags.md).
+You might want to use some feature flags for specific audio backends, described [here](https://github.com/spoddify-mopped/spotifyd/blob/master/docs/src/installation/Feature-flags.md).
 
 Install Spotifyd:
 
