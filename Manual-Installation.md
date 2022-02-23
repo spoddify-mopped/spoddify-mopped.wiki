@@ -83,7 +83,7 @@ and insert the following content:
 ```bash
 [Unit]
 Description=A spotify player for office use, with a voting system to select music and automatic song sorting.
-Documentation=https://github.com/spoddify-mopped/spotifyd/wiki
+Documentation=https://github.com/spoddify-mopped/spoddify-mopped/wiki
 Wants=sound.target
 After=sound.target
 Wants=network-online.target
@@ -142,10 +142,10 @@ and put the following content into it:
 }
 ```
 
-Follow [this guide](https://github.com/davidborzek/spoddify-mopped/wiki/Create-a-Spotify-Developer-App) to create a Spotify developer app and replace `<YOUR_SPOTIFY_CLIENT_ID>` and `<YOUR_SPOTIFY_CLIENT_SECRET>`.
+Follow [this guide](https://github.com/spoddify-mopped/spoddify-mopped/wiki/Create-a-Spotify-Developer-App) to create a Spotify developer app and replace `<YOUR_SPOTIFY_CLIENT_ID>` and `<YOUR_SPOTIFY_CLIENT_SECRET>`.
 It may also be necessary to adapt the `redirectBaseUri`. This might be the local ip of your host.
 
-More information about _Config via File_ can be found [here](https://github.com/davidborzek/spoddify-mopped/wiki/Config-File).
+More information about _Config via File_ can be found [here](https://github.com/spoddify-mopped/spoddify-mopped/wiki/Config-File).
 
 Now you can start the service:
 
