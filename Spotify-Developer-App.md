@@ -26,4 +26,4 @@ To use Spoddify Mopped a Spotify developer app is required. This guide provides 
 
 Configure the Spoddify Mopped with the obtained _Client ID_ and the _Client Secret_. You might want to change the Redirect Base URI as well.
 
-More information about _Config via File_ can be found [here](https://github.com/davidborzek/spoddify-mopped/wiki/Config-File). 
+More information about _Config via File_ can be found [here](https://github.com/spoddify-mopped/spoddify-mopped/wiki/Config-File). 
