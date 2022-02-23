@@ -100,7 +100,7 @@ If you want to disable it and use an own instance of Spotifyd, the player's name
 
 ## path
 
-Path to the Spotifyd binary. This requires the [Spotifyd fork](https://github.com/davidborzek/spotifyd) which enables oauth login.
+Path to the Spotifyd binary. This requires the [Spotifyd fork](https://github.com/spoddify-mopped/spotifyd) which enables oauth login.
 
 - Type: `string`
 - Default: `spotifyd`
