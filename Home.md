@@ -18,10 +18,4 @@ But it can be run on any other machine as well.
 
 For detailed instructions on how to setup Node.js and SpoddifyMopped follow these guides:
 
-- [Setup manually](https://github.com/davidborzek/spoddify-mopped/wiki/Manual-Installation)
-
-# Contributing
-
-Contributing and pull requests are very welcome.
-
-More information about contributing to this project can be found [here](https://github.com/davidborzek/spoddify-mopped/blob/main/CONTRIBUTING.md)
+- [Setup manually](https://github.com/spoddify-mopped/spoddify-mopped/wiki/Manual-Installation)
