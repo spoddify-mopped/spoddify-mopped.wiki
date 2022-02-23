@@ -83,7 +83,7 @@ and insert the following content:
 ```bash
 [Unit]
 Description=A spotify player for office use, with a voting system to select music and automatic song sorting.
-Documentation=https://github.com/davidborzek/spoddify-mopped/
+Documentation=https://github.com/spoddify-mopped/spotifyd/wiki
 Wants=sound.target
 After=sound.target
 Wants=network-online.target
