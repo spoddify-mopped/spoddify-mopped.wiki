@@ -8,6 +8,12 @@ The config file looks like this:
   "app": {
     "name": "SpoddifyMopped"
   },
+  "customPluginPaths": ["/path/to/plugins"],
+  "plugins": {
+    "spoddify-mopped-someplugin": {
+      "key": "value"
+    }
+  },
   "server": {
     "port": 8080,
     "dataPath": "./"
@@ -35,6 +41,20 @@ This configures the name of the application used to set the name of the Spotify 
 
 - Type: `string`
 - Default: `SpoddifyMopped`
+
+# customPluginPaths
+
+Configure custom paths where installed plugins are located. This can also be a direct path to a single plugin.
+
+- Type: `Array<string>`
+- Default: `[]`
+
+# plugins
+
+Configuration for installed plugins.
+
+- Type: `Map<PluginIdentifier, Map<string, any>>`
+- Default: `{}`
 
 # server
 
